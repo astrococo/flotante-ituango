@@ -1,4 +1,4 @@
-fechas en catálogo: 598
+fechas en catálogo: 596
 zona existente 38737
 fechas nuevas: 0
 /home/runner/work/flotante-ituango/flotante-ituango/satelite/corredor.py:87: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
