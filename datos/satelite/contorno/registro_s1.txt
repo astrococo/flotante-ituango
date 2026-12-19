@@ -1,3 +1,4 @@
 grilla (2298, 696) contorno 1505.26 ha
-fechas S1: 532
-S1 listo: nuevas 0 total 532
+fechas S1: 534
+s1 0 2026-12-17 -22.39
+S1 listo: nuevas 2 total 534
